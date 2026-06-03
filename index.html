@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aladdin Magic Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stars"></div>
+
+    <div class="container">
+        <h1>🕌 Aladdin Magic Stopwatch</h1>
+
+        <div class="lamp">🪔</div>
+
+        <div class="stopwatch">
+            <span id="minutes">00</span> :
+            <span id="seconds">00</span> :
+            <span id="milliseconds">00</span>
+        </div>
+
+        <div class="buttons">
+            <button onclick="startStopwatch()">Start</button>
+            <button onclick="pauseStopwatch()">Pause</button>
+            <button onclick="resetStopwatch()">Reset</button>
+            <button onclick="recordLap()">Lap</button>
+        </div>
+
+        <div class="lap-container">
+            <h2>Magic Scroll Records</h2>
+            <ul id="laps"></ul>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>

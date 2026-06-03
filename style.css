@@ -1,0 +1,123 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Trebuchet MS', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        135deg,
+        #1d0f00,
+        #432500,
+        #6b3f00
+    );
+    overflow:hidden;
+}
+
+.stars{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background-image:
+    radial-gradient(white 1px, transparent 1px);
+    background-size:40px 40px;
+    opacity:0.3;
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    text-align:center;
+    background:rgba(0,0,0,0.4);
+    padding:40px;
+    border-radius:25px;
+    border:3px solid gold;
+    backdrop-filter:blur(8px);
+    box-shadow:
+    0 0 30px gold,
+    0 0 60px orange;
+}
+
+h1{
+    color:#ffd700;
+    margin-bottom:20px;
+    font-size:2.5rem;
+    text-shadow:0 0 20px gold;
+}
+
+.lamp{
+    font-size:80px;
+    margin-bottom:20px;
+    animation:float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+.stopwatch{
+    font-size:4rem;
+    color:#fff5c3;
+    margin:25px 0;
+    text-shadow:
+    0 0 10px gold,
+    0 0 20px orange;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:gold;
+    color:#000;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    font-size:1rem;
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:#ffcc00;
+    box-shadow:
+    0 0 15px gold,
+    0 0 30px orange;
+}
+
+.lap-container{
+    margin-top:30px;
+}
+
+.lap-container h2{
+    color:#ffd700;
+    margin-bottom:15px;
+}
+
+#laps{
+    list-style:none;
+    max-height:200px;
+    overflow-y:auto;
+}
+
+#laps li{
+    background:rgba(255,215,0,0.15);
+    margin:8px;
+    padding:10px;
+    border-radius:10px;
+    color:white;
+    border:1px solid gold;
+}
